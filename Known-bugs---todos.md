@@ -1,0 +1,3 @@
+* Memoized methods does not appear in spec
+* Literal not yet implemented
+* override Y/N existing spec
